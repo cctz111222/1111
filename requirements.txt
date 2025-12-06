@@ -1,0 +1,13 @@
+argbind>=0.3.7
+descript-audiotools>=0.7.2
+einops
+numpy==1.26
+tqdm
+numba>=0.5.7
+tensorboard
+torchmetrics
+opencv-python>=4.5.0
+# Optional: For AV-HuBERT
+# fairseq
+# Optional: For EMOCA
+# (EMOCA requires specific setup, see their repository)
